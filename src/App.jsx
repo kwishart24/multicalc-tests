@@ -1,15 +1,15 @@
 import { useState } from 'react';
 import './App.css';
-import FormWrapper from './FormWrapper';
-import CalculatorWrapper from './CalculatorWrapper';
-import { OperandContext } from './context/OperandContext';
+import FormWrapper from './FormWrapper.jsx';
+import CalculatorWrapper from './CalculatorWrapper.jsx';
+import { OperandContext } from './context/OperandContext.jsx';
 
 function App() {
   const [operand, setOperand] = useState(0);
 
   return (
     <main>
-      <h1>MultiCalc</h1>
+      <h1>Multi-Calc</h1>
       <OperandContext.Provider value={{ operand, setOperand }}>
         <FormWrapper />
         <CalculatorWrapper />
