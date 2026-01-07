@@ -8,6 +8,6 @@ describe('App test suite', () => {
     expect(screen.getByRole('main')).toBeInTheDocument();
     expect(
       screen.getByRole('heading', { level: 1, name: /Multi-Calc/i })
-    ).toBeInTheDocument();
+    ).toBeInTheDocument(); 
   });
 });

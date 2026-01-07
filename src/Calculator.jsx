@@ -1,7 +1,7 @@
 import { useMemo, useContext } from 'react';
-import Calculation from './Calculation';
+import Calculation from './Calculation.jsx';
 import styles from './Calculator.module.css';
-import { OperandContext } from './context/OperandContext';
+import { OperandContext } from './context/OperandContext.jsx';
 
 function Calculator() {
   const { operand } = useContext(OperandContext);
@@ -10,12 +10,12 @@ function Calculator() {
   }, [operand]);
 
   const cubed = useMemo(() => {
-    return operand ** 2;
+    return operand ** 3;
   }, [operand]);
 
   const multiplyByThree = useMemo(() => {
-    operand * 3;
-  }, [operand]);
+    return operand * 3;
+  }, [operand]); 
 
   const squareRoot = useMemo(() => {
     return Math.sqrt(operand);
